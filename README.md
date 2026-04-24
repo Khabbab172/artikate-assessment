@@ -61,6 +61,3 @@ You can now visit the endpoints or check the Django Silk profiler at `http://127
 ## Documents
 - **`ANSWERS.md`**: Contains the Incident Log (Section 1), SIGKILL explanation (Section 2), Async Thread-Local explanation (Section 3), and Architecture Reviews (Section 4).
 - **`DESIGN.md`**: Contains the architectural decisions and rate limiter design for the job queue (Section 2).
-
-## Optional Loom Recording
-[Insert Loom Link Here]
